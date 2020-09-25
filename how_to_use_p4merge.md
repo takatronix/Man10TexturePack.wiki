@@ -5,6 +5,7 @@
 
 Windows/Mac/Linux版(さらに32bit/64bitも)あるので自分の環境にあったものをDownloadしてください。
 書いた人がWindows(64bit)でやったので以下はWindowsの手順です。
+Macでの手順は [こちらのBlog](https://blog.stedplay.com/how-to-use-sourcetree-with-p4merge/) とか参考にしてください。
 
 ## P4Mergeのインストール
 
